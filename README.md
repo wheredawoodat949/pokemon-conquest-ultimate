@@ -2,7 +2,7 @@
 
 ## Play
 
-Step 1: Open Releases and download `Pokemon Conquest Ultimate v4.0.4.nds`.
+Step 1: Open Releases and download the Ultimate v4.0.4 .nds file.
 
 Step 2: In Delta, import the downloaded .nds file.
 
