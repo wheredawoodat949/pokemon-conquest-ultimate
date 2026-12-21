@@ -2,6 +2,8 @@
 
 ## Play
 
+[Download Delta (official)](https://faq.deltaemulator.com/getting-started/get-delta)
+
 Step 1: Open Releases and download the Ultimate v4.0.4 .nds file.
 
 Step 2: In Delta, import the downloaded .nds file.
